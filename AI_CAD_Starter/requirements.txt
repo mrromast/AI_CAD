@@ -1,0 +1,4 @@
+streamlit>=1.43
+ollama>=0.5
+ezdxf>=1.4
+Pillow>=11

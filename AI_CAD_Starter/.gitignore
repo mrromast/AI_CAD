@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local settings
+.env
+
+# Local documents and databases
+data/
+storage/
+indexes/
+qdrant_storage/
+outputs/
+temporary/
+
+# Databases
+*.sqlite3
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary
+*.log
+.DS_Store
